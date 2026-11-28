@@ -4,7 +4,9 @@
 
 ## Tarık Nigar
 
-**Computer Engineer AI / ML Engineer**
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=a855f7&center=true&vCenter=true&width=640&lines=Hello%20I'm%20Tar%C4%B1k;Computer%20Engineer;Software%20Developer)](https://git.io/typing-svg)
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tariknigar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
