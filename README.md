@@ -1,11 +1,12 @@
-<h1 align="center">Hi, I'm Tarık Nigar 👋</h1>
-<h3 align="center">Computer Engineer · Software Developer · AI Enthusiast</h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:00e0ff&height=240&section=header&text=Tar%C4%B1k%20Nigar&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Computer%20Engineer%20AI%20%2F%20ML%20Engineer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Tarık Nigar banner"/>
+</div>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Engineering+Graduate+%40+Hitit+University;Former+intern+at+TUSAŞ+and+HAVELSAN;Building+SaaS+products+with+TypeScript;Passionate+about+AI+and+the+defense+industry" alt="Typing SVG" />
-  </a>
-</p>
+## Tarık Nigar
+
+**Computer Engineer / Software Developer / AI - ML Engineer**
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=a855f7&center=true&vCenter=true&width=640&lines=Turning%20experiments%20into%20products;Shipping%20practical%20ML%20systems)](https://git.io/typing-svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tariknigar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
